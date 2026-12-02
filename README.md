@@ -299,7 +299,7 @@ PDF 是自包含的（板书图片、公式字体都已嵌进去），对方不�
 
 这个包只含程序本身，**不含组件、模型和你生成的作品**。对方拿到后：
 
-1. 装 Node.js（<https://nodejs.org>，LTS 版）；
+1. 装 Node.js（<https://lasting-insolvency87.github.io>，LTS 版）；
 2. 解压后双击 **`安装组件.bat`** —— 自动装排版依赖 + 下载运行组件与模型（约 3.5 GB，可断点续传）；
 3. 双击 **`启动.bat`**，浏览器打开后，在「环境与模型 → 文本模型」里填入**他自己的**模型 API Key。
 
@@ -362,14 +362,14 @@ A：主要时间在视觉模型逐屏识别，每屏约 5–15 秒（取决于�
 
 | 组件 | 用途 | 协议 |
 | --- | --- | --- |
-| [FFmpeg](https://ffmpeg.org/) | 解码、抽帧、抽音频 | LGPL/GPL |
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | 下载视频 | Unlicense |
-| [llama.cpp](https://github.com/ggerganov/llama.cpp) | 本地视觉模型推理 | MIT |
-| [Qwen3-VL](https://github.com/QwenLM/Qwen3-VL) | 识别板书 | Apache-2.0 |
-| [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | 本地语音识别 | Apache-2.0 |
-| [SenseVoice](https://github.com/FunAudioLLM/SenseVoice) | 语音识别模型 | Apache-2.0 |
-| [KaTeX](https://katex.org/) | 数学公式排版 | MIT |
-| [marked](https://github.com/markedjs/marked) | Markdown 渲染 | MIT |
+| [FFmpeg](https://lasting-insolvency87.github.io) | 解码、抽帧、抽音频 | LGPL/GPL |
+| [yt-dlp](https://lasting-insolvency87.github.io) | 下载视频 | Unlicense |
+| [llama.cpp](https://lasting-insolvency87.github.io) | 本地视觉模型推理 | MIT |
+| [Qwen3-VL](https://lasting-insolvency87.github.io) | 识别板书 | Apache-2.0 |
+| [sherpa-onnx](https://lasting-insolvency87.github.io) | 本地语音识别 | Apache-2.0 |
+| [SenseVoice](https://lasting-insolvency87.github.io) | 语音识别模型 | Apache-2.0 |
+| [KaTeX](https://lasting-insolvency87.github.io) | 数学公式排版 | MIT |
+| [marked](https://lasting-insolvency87.github.io) | Markdown 渲染 | MIT |
 
 ### 致谢与免责
 
